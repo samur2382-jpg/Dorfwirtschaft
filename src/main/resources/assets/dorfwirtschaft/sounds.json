@@ -1,0 +1,14 @@
+{
+  "tax_collect": {
+    "subtitle": "subtitles.dorfwirtschaft.tax_collect",
+    "sounds": [
+      "dorfwirtschaft:tax_collect"
+    ]
+  },
+  "mail_arrive": {
+    "subtitle": "subtitles.dorfwirtschaft.mail_arrive",
+    "sounds": [
+      "dorfwirtschaft:mail_arrive"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B",
+    "F"
+  ],
+  "key": {
+    "B": "minecraft:barrel",
+    "F": "minecraft:oak_fence"
+  },
+  "result": {
+    "id": "dorfwirtschaft:mailbox",
+    "count": 1
+  }
+}

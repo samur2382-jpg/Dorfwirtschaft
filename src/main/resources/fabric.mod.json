@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dorfwirtschaft",
+  "version": "${version}",
+  "name": "Dorfwirtschaft",
+  "description": "Realistische Dorfbewohner-Wirtschaft mit Steuern, Handel und Post.",
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/dorfwirtschaft/textures/block/tax_chest_front.png",
+  "entrypoints": {
+    "main": [
+      "de.dorfwirtschaft.Dorfwirtschaft"
+    ],
+    "client": [
+      "de.dorfwirtschaft.client.DorfwirtschaftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

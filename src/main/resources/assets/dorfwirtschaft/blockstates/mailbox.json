@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,mail=false": {
+      "model": "dorfwirtschaft:block/mailbox"
+    },
+    "facing=north,mail=true": {
+      "model": "dorfwirtschaft:block/mailbox_mail"
+    },
+    "facing=east,mail=false": {
+      "model": "dorfwirtschaft:block/mailbox",
+      "y": 90
+    },
+    "facing=east,mail=true": {
+      "model": "dorfwirtschaft:block/mailbox_mail",
+      "y": 90
+    },
+    "facing=south,mail=false": {
+      "model": "dorfwirtschaft:block/mailbox",
+      "y": 180
+    },
+    "facing=south,mail=true": {
+      "model": "dorfwirtschaft:block/mailbox_mail",
+      "y": 180
+    },
+    "facing=west,mail=false": {
+      "model": "dorfwirtschaft:block/mailbox",
+      "y": 270
+    },
+    "facing=west,mail=true": {
+      "model": "dorfwirtschaft:block/mailbox_mail",
+      "y": 270
+    }
+  }
+}

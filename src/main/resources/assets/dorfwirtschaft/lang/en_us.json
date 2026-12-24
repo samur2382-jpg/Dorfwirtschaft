@@ -1,0 +1,9 @@
+{
+  "block.dorfwirtschaft.tax_chest": "Tax Chest",
+  "block.dorfwirtschaft.mailbox": "Mailbox",
+  "message.dorfwirtschaft.mail": "New mail from %s: daily report, day %s",
+  "message.dorfwirtschaft.no_village": "No tax chest nearby.",
+  "message.dorfwirtschaft.simulated": "Simulated %s day(s) in %s.",
+  "subtitles.dorfwirtschaft.tax_collect": "Coins clink",
+  "subtitles.dorfwirtschaft.mail_arrive": "Mail arrives"
+}

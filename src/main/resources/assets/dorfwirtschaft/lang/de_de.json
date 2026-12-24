@@ -1,0 +1,9 @@
+{
+  "block.dorfwirtschaft.tax_chest": "Steuertruhe",
+  "block.dorfwirtschaft.mailbox": "Briefkasten",
+  "message.dorfwirtschaft.mail": "Neue Post aus %s: Tagesbericht Tag %s",
+  "message.dorfwirtschaft.no_village": "Keine Steuertruhe in der Nähe.",
+  "message.dorfwirtschaft.simulated": "%s Tag(e) in %s simuliert.",
+  "subtitles.dorfwirtschaft.tax_collect": "Münzen klingen",
+  "subtitles.dorfwirtschaft.mail_arrive": "Die Post ist da"
+}

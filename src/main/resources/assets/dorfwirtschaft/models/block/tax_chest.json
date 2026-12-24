@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "dorfwirtschaft:block/tax_chest_top",
+    "front": "dorfwirtschaft:block/tax_chest_front",
+    "side": "dorfwirtschaft:block/tax_chest_side"
+  }
+}
