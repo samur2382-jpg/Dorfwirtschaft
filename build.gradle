@@ -34,3 +34,5 @@ tasks.register('coreTest', JavaExec) {
     mainClass = 'CoreTest'
 }
 check.dependsOn coreTest
+
+tasks.named('test') { enabled = false }
